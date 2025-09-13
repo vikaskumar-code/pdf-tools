@@ -352,6 +352,7 @@ function getDocument(src = {}) {
           cMapUrl &&
           standardFontDataUrl &&
           wasmUrl &&
+          typeof document !== "undefined" &&
           isValidFetchUrl(cMapUrl, document.baseURI) &&
           isValidFetchUrl(standardFontDataUrl, document.baseURI) &&
           isValidFetchUrl(wasmUrl, document.baseURI)
