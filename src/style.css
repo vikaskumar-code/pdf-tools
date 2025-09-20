@@ -1,0 +1,40 @@
+body, html {
+  height: 100%;
+  margin: 0;
+  background-color: #f0f0f0;
+  font-family: sans-serif;
+}
+
+#pdf-viewer-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+#pdf-controls {
+  background: #333;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+#pdf-viewer {
+  flex-grow: 1;
+  overflow: auto;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Align to the top */
+  padding-top: 20px; /* Add some space at the top */
+}
+
+#pdf-canvas {
+  border: 1px solid black;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* For mobile phones: */
+@media only screen and (max-width: 768px) {
+  #pdf-canvas {
+    width: 100%;
+  }
+}
